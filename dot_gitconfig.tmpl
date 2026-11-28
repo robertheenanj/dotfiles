@@ -12,5 +12,3 @@
 	gpgsign = true
 [core]
 	excludesFile = {{ .chezmoi.homeDir }}/.config/git/ignore
-[includeIf "gitdir:~/Projects/forgejo/"]
-	path = {{ .chezmoi.homeDir }}/.config/git/forgejo.inc
