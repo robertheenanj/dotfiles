@@ -1,0 +1,30 @@
+# GLOBAL IGNORES: OS, DESKTOP, EDITOR CLUTTER
+
+# Linux/KDE
+.directory
+.Trash-*
+*~
+.nfs*
+
+# Editors
+.vscode
+.idea/
+*.swp
+*.swo
+*.kate-swp
+Session.vim
+.netrwhist
+
+# Local env and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.kdbx
+
+# Scratch and logs
+*.log
+*.tmp
+*.bak
+.cache/

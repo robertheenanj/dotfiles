@@ -1,7 +1,7 @@
 [user]
 	name = {{ .name }}
 	email = {{ .email }}
-	signingkey = /home/robertheenan/.ssh/id_ed25519.pub
+	signingkey = {{ .chezmoi.homeDir }}/.ssh/id_ed25519.pub
 [init]
 	defaultBranch = main
 [pull]
@@ -11,6 +11,6 @@
 [commit]
 	gpgsign = true
 [core]
-	excludesFile = /home/robertheenan/.config/git/ignore
+	excludesFile = {{ .chezmoi.homeDir }}/.config/git/ignore
 [includeIf "gitdir:~/Projects/forgejo/"]
-	path = /home/robertheenan/.config/git/forgejo.inc
+	path = {{ .chezmoi.homeDir }}/.config/git/forgejo.inc
