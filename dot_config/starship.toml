@@ -1,4 +1,4 @@
-format ="$username$hostname$container$directory$git_branch$git_status$time$all"
+format ="$sudo$username$hostname$container$directory$git_branch$git_status$time$all"
 
 [username]
 show_always = true
@@ -8,7 +8,7 @@ style_root = "bold red"
 
 [hostname]
 ssh_only = true
-ssh_symbol = "\u0001F310"
+ssh_symbol = "\uf0ac "
 format = "on [$ssh_symbol$hostname]($style) in "
 style = "bold purple"
 
