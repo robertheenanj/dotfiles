@@ -1,0 +1,28 @@
+format ="$username$hostname$container$directory$git_branch$git_status$time$all"
+
+[username]
+show_always = true
+format = "[$user]($style) in "
+style_user = "bold yellow"
+style_root = "bold red"
+
+[hostname]
+ssh_only = true
+ssh_symbol = "\u0001F310"
+format = "on [$ssh_symbol$hostname]($style) in "
+style = "bold purple"
+
+[container]
+format = "[\u2B22 $name]($style) "
+
+[sudo]
+disabled = false
+symbol = "\uf132 "
+format = "[$symbol]($style)"
+style = "bold red"
+
+[time]
+disabled = false
+format = "[$time]($style) "
+time_format = "%a %b %d %H:%M"
+style = "dimmed white"
