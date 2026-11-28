@@ -4,12 +4,12 @@
 
 ## Inventory
 
-|   Area   |  Files                                                          |
-|----------|-------------------------------------------------------------------|
-|   Shell  | `~/.bashrc` (stock Fedora), modular config in `~/.bashrc.d/`        |
-|  Prompt  | `~/.config/starship.toml`                                         |
-|   Git    | `~/.gitconfig` (templated), global ignore in `~/.config/git/ignore` |
-|   SSH    | `~/.ssh/config` (config only, never keys)                         |
+| Area | Files |
+| --- | --- |
+| Shell | `~/.bashrc` (stock Fedora), modular config in `~/.bashrc.d/` |
+| Prompt | `~/.config/starship.toml` |
+| Git | `~/.gitconfig` (templated), global ignore in `~/.config/git/ignore` |
+| SSH | `~/.ssh/config` (config only, never keys) |
 
 ## Bootstrap a new machine
 
@@ -66,12 +66,18 @@ chezmoi re-add            # pull in edits made directly to target files
 
 ## Repo layout
 
-| file | function |
-| -------------------------- | ------------------------------------------- |
+| file | deploys to |
+| ----------- | ---------- |
 | .chezmoi.toml.tmpl | chezmoi config and template data |
 | .chezmoiignore | repo files that are not deployed to $HOME |
 | .pre-commit-config.yaml | gitleaks hook |
 | dot_bashrc | ~/.bashrc |
+| dot_bashrc.d/00-history.sh | command history |
+| dot_bashrc.d/10-aliases.sh | aliases |
+| dot_bashrc.d/20-fzf.sh | fuzzy finder |
+| dot_bashrc.d/80-zoxide | zoxide init |
+| dot_bashrc.d/90-starship.sh | starship prompt init |
+| dot_config/starship.toml | `/.config/git/ignore` |
 | dot_gitconfig.tmpl | ~/.gitconfig |
 | dot_config/git/ignore | ~/.config/git/ignore |
-| private_dot_ssh/config | ~/.ssh/config |
+| private_dot_ssh/config | ~/.ssh/config |
