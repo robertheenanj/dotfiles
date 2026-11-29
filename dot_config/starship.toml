@@ -1,28 +1,47 @@
-format ="$sudo$username$hostname$container$directory$git_branch$git_status$time$all"
+add_newline = false
+format ='$time$sudo$container\[$username@$hostname $directory$git_branch$git_status\]$character'
 
-[username]
-show_always = true
-format = "[$user]($style) in "
-style_user = "bold yellow"
-style_root = "bold red"
-
-[hostname]
-ssh_only = true
-ssh_symbol = "\uf0ac "
-format = "on [$ssh_symbol$hostname]($style) in "
-style = "bold purple"
-
-[container]
-format = "[\u2B22 $name]($style) "
+[time]
+disabled = false
+format = '[$time]($style) '
+time_format = "%m/%d/%y %H:%M"
+style = "dimmed white"
 
 [sudo]
 disabled = false
 symbol = "\uf132 "
 format = "[$symbol]($style)"
-style = "bold red"
+style = "bold #FFD700"
 
-[time]
-disabled = false
-format = "[$time]($style) "
-time_format = "%a %b %d %H:%M"
-style = "dimmed white"
+[container]
+format = "[\u2B22 $name]($style) "
+
+[username]
+show_always = true
+format = '[$user]($style)'
+style_user = "bold blue"
+style_root = "bold #FFD700"
+
+[hostname]
+ssh_only = false
+ssh_symbol = "\uf0ac "
+format = '[$ssh_symbol$hostname]($style)'
+style = "bold blue"
+
+[directory]
+truncation_length = 1
+truncate_to_repo = false
+format = '[$path]($style)'
+style = "bold green"
+
+[git_branch]
+format = ' [\($branch\)]($style)'
+style = "purple"
+
+[git_status]
+format = '( [$all_status$ahead_behind]($style))'
+style = "purple"
+
+[character]
+success_symbol = '[\$](bold white)'
+error_symbol = '[\$](bold red)'
