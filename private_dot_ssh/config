@@ -3,3 +3,7 @@ Host github.com
   IdentityFile ~/.ssh/id_ed25519
   IdentitiesOnly yes
 
+Host 10.12.20.*
+  StrictHostKeyChecking no
+  UserKnownHostFile /dev/null
+  LogLevel ERROR
