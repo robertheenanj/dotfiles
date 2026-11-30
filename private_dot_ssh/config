@@ -5,5 +5,5 @@ Host github.com
 
 Host 10.12.20.*
   StrictHostKeyChecking no
-  UserKnownHostFile /dev/null
+  UserKnownHostsFile /dev/null
   LogLevel ERROR
